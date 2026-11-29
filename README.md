@@ -51,4 +51,4 @@ This toy model shows how network topology and disturbance location influence the
 
 ## Publication disclosure
 
-The experiment and accompanying code were developed with AI assistance. Human review of methodology, results, and interpretation is recommended before publication. No GitHub upload has been performed.
+The experiment and accompanying code were developed with AI assistance. Human review of methodology, results, and interpretation is recommended before publication.
